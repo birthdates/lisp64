@@ -1,0 +1,16 @@
+# Build artifacts
+build/
+bin/
+*.o
+*.out
+*.dSYM/
+
+# macOS
+.DS_Store
+
+# Temporary / editor files
+*.swp
+*.swo
+*~
+__pycache__/
+*.pyc
